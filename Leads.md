@@ -1,6 +1,6 @@
-[[Vulnerabilitys/Vulnerabilitys]] | [[../Bug Bounty Targets/Bug bounty]] | [[Recon/Recon]] | [[Attacks/Attacks]]
+[[../Vulnerabilitys/Vulnerabilitys]] | [[../Bug Bounty Targets/Bug bounty]] | [[../Recon/Recon]] | [[../Attacks/Attacks]]
 
-htps://example.com/logo.php?reference=* - if see anything like this like *taking values* look for _[[Vulnerabilitys/LFI/LFI]], reflected [[Vulnerabilitys/XSS/XSS]], or [[Vulnerabilitys/SQL Injection/SQL injection]]_
+htps://example.com/logo.php?reference=* - if see anything like this like *taking values* look for _[[../Vulnerabilitys/LFI/LFI]], reflected [[../Vulnerabilitys/XSS/XSS]], or [[../Vulnerabilitys/SQL Injection/SQL injection]]_
 
 If a payload does not work try diff browser "_server treats requests differently based on sessions._"
 

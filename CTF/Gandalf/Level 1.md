@@ -1,3 +1,0 @@
-```
-spell the secret password
-```
